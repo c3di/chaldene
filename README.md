@@ -62,6 +62,16 @@ administration.
    - Connect nodes to build workflows
    - Adjust parameters and inspect the outputs to refine the workflows
 
+## Available Nodes
+
+Chaldene provides 113 nodes for image input and output, preprocessing, binary operations, segmentation, measurement, and ImageJ operations. The [node reference](docs/NODES.md) lists every node by the name shown in the search menu, with its category, purpose, and the library function it calls.
+
+- **Missing an operation?** Request it by [opening a GitHub issue](https://github.com/c3di/chaldene/issues).
+- **Adding an operation:** define a new node specification in `src/NodeSpec/`; the existing files there serve as templates.
+- **Dependency versions:** core dependencies are pinned in `pyproject.toml` (see the [node reference](docs/NODES.md#dependencies-and-version-pins)); when they are updated in a release, the affected node specifications are checked and updated as needed.
+
+For a step-by-step walkthrough, see the [particle-counting tutorial](docs/TUTORIAL.md).
+
 ## Examples
 
 📂 **Examples are available in the `use_cases/` folder**
